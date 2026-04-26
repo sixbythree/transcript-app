@@ -20,11 +20,13 @@ Graduated from [ideas app](https://ideas.six-hq.com).
 
 ## Getting Started
 
-- [ ] Define the stack
-- [ ] Outline MVP scope
-- [ ] Create first milestone
+- [x] Define the stack
+- [x] Outline MVP scope
+- [x] Create first milestone
+- [ ] Set up Xcode project (Swift + SwiftUI)
+- [ ] Implement Milestone 1 — solo transcription
 
 ## Spec
 
-_Fill in the spec here._
+See [SPEC.md](SPEC.md).
 
